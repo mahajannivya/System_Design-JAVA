@@ -8,7 +8,7 @@ A class should only have a single reason to change or do only one thing. It does
 A class should open for extension but closed for modification. It means the class should be abled to add new functionality without changing the existing code.
 
 ## L:Liskov Substitution Principle ##
-A child class should be usable wherever it's parent class is expected, without breaking the program's behavior.
+A child class should be usable wherever it's parent class is expected, without breaking the program's behavior. In this maybe the classes are implementing the interface or extending the abstract but the classes are obliged to override methods properly.
 
 ## I: Interface Segregation Principle ##
 A class should not be forced to implement their parent's methods unnecessarily.
