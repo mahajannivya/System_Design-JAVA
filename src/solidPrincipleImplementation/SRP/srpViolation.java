@@ -14,17 +14,17 @@ import java.util.List;
     }
 
      class StudentImpl{
-     private List<Student> students=new ArrayList<>();
+     private List<Students> students=new ArrayList<>();
 
      // To add Student
-     void addStudent(Student s){
+     void addStudent(Students s){
          students.add(s);
          System.out.println("New student is added ");
      }
 
      // To get Student
         void  getStudents(){
-            for (Student s:students) {
+            for (Students s:students) {
                 System.out.println("Student name is " +s.name + " and marks is "+ s.marks );
             }
         }
@@ -39,9 +39,9 @@ public class srpViolation {
     public static void main(String[] args) {
         StudentImpl s=new StudentImpl();
 
-        s.addStudent(new Student("Rahul",89));
-        s.addStudent(new Student("naman",39));
-        s.addStudent(new Student("ram",78));
+        s.addStudent(new Students("Rahul",89));
+        s.addStudent(new Students("naman",39));
+        s.addStudent(new Students("ram",78));
 
         s.getStudents();
 
