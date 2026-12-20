@@ -2,7 +2,7 @@ package solidPrincipleImplementation.OCP;
 
 
 class Payment {
-    //violated OCP cuz if i had to add the credit card i have to edit this code
+    //violated OCP cuz if i had to add the CASH i have to edit this code
     void pay(String type) {
 
         if (type.equals("UPI")) {
