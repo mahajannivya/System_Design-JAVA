@@ -53,5 +53,8 @@ public class Impl {
         TextEditor editor3=new TextEditor(new italic());
         editor3.edit("Lavanya");
 
+        //  In this code , Stratergy Design pattern is demonstrated by the texteditor behvior we can quickly change from upper to lower or bold this is stratergy pattern. 
+
+     
     }
 }
