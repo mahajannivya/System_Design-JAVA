@@ -1,4 +1,4 @@
-#SOLID Principal#
+# SOLID Principal #
 SOLID is a set of 5 principles used to write clean, maintainable and flexible code . It helps us design classes so that changes are easier and code is easier is understand.
 
 ## S:Single Responsibility Principle ##
