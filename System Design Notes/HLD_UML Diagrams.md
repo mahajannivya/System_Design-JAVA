@@ -5,7 +5,7 @@ UML(Unified Modified Language) is a visual way for writing the structure of the 
 - how a process works
 - how different parts of application communicate
 
-##Types of UML Diagrams##
+## Types of UML Diagrams ##
 1. Structural(Static) Diagram : Shows how the application is structured.
    - Class Diagrams: Use to represent the class diagram. This works as:
       - 1st column is Class Name
