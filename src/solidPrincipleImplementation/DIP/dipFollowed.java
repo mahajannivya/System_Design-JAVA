@@ -3,7 +3,6 @@ package solidPrincipleImplementation.DIP;
 interface Notification {
     void send();
 }
-
 class EmailNotifications implements Notification {
 
     public void send() {
