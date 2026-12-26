@@ -6,3 +6,8 @@ It attaches additional responsibilities to an object dynamically decorator provi
 
 # Command Design Pattern #
 It converts a request into separable object called a command object. Instead of an object directly performing an operation ,we create a separate object that represent that request. It encapsulates a request as an object , thereby you letting the parameterize clients with different request queue or log request and support undoable operations.
+
+#  Adapter Design Pattern #
+It converts the interface of a class into another interface that client expects . Adapter lets classes work together that could not otherwise because of incompatible interface. In simple words, sometimes we have two classes that cannot communicate because they have different method names or interfaces. We create an Adapter class that acts as a bridge between them. 
+
+
